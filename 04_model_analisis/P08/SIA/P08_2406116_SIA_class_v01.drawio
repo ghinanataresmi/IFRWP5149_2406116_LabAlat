@@ -1,0 +1,64 @@
+<mxfile host="65bd71144e">
+    <diagram id="w5oyxihhYA7ne_Af6IFt" name="SIA Class Diagram Final">
+        <mxGraphModel dx="5164" dy="3357" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" value="P08 SIA Class Diagram Desain v01" vertex="1">
+                    <mxGeometry height="30" width="400" x="180" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" value="Class diagram desain Sistem Informasi Akademik dalam package Akademik dari tabel skenario SIA Pertemuan 5" vertex="1">
+                    <mxGeometry height="25" width="750" x="180" y="127" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-3" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=140;tabHeight=28;tabPosition=left;html=1;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=15;" value="Akademik" vertex="1">
+                    <mxGeometry height="530" width="1150" x="130" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-4" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="172" width="240" x="240" y="245" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-5" parent="NfaGsOylKQZxP1JicN_K-4" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="- nim: String&#xa;- nama: String&#xa;- programStudi: String&#xa;- angkatan: int&#xa;- statusAktif: boolean" vertex="1">
+                    <mxGeometry height="80" width="240" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-6" parent="NfaGsOylKQZxP1JicN_K-4" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+                    <mxGeometry height="8" width="240" y="108" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-7" parent="NfaGsOylKQZxP1JicN_K-4" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ tambah(): void&#xa;+ ubah(): void&#xa;+ hapus(): void" vertex="1">
+                    <mxGeometry height="56" width="240" y="116" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-8" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="186" width="260" x="660" y="245" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-9" parent="NfaGsOylKQZxP1JicN_K-8" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="- idNilai: String&#xa;- kodeMataKuliah: String&#xa;- namaMataKuliah: String&#xa;- semester: String&#xa;- nilai: int&#xa;- status: StatusNilai" vertex="1">
+                    <mxGeometry height="96" width="260" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-10" parent="NfaGsOylKQZxP1JicN_K-8" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+                    <mxGeometry height="8" width="260" y="124" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-11" parent="NfaGsOylKQZxP1JicN_K-8" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ inputNilai(nilai: int): void&#xa;+ publikasikan(): void" vertex="1">
+                    <mxGeometry height="54" width="260" y="132" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-12" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;&lt;enumeration&gt;&gt;&#xa;StatusNilai" vertex="1">
+                    <mxGeometry height="96" width="190" x="1000" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-13" parent="NfaGsOylKQZxP1JicN_K-12" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="BELUM_TERPUBLIKASI&#xa;TERPUBLIKASI" vertex="1">
+                    <mxGeometry height="58" width="190" y="38" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-14" edge="1" parent="1" source="NfaGsOylKQZxP1JicN_K-4" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;labelBackgroundColor=#ffffff;" target="NfaGsOylKQZxP1JicN_K-8" value="memiliki">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-15" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="1" vertex="1">
+                    <mxGeometry height="26" width="30" x="485" y="307" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-16" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="0..*" vertex="1">
+                    <mxGeometry height="26" width="40" x="620" y="307" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-17" edge="1" parent="1" source="NfaGsOylKQZxP1JicN_K-8" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#000000;labelBackgroundColor=#ffffff;" target="NfaGsOylKQZxP1JicN_K-12" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NfaGsOylKQZxP1JicN_K-18" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;spacingRight=10;fontSize=11;" value="Catatan Desain Class Diagram SIA (Pertemuan 8):&#xa;1. Seluruh class domain SIA berada di dalam package Akademik, diturunkan dari tabel skenario Pertemuan 5 (SIA-UC08 s.d. SIA-UC13).&#xa;2. Class Mahasiswa memiliki method tambah(), ubah(), dan hapus() untuk mendukung pengelolaan data mahasiswa (SIA-UC10 s.d. SIA-UC13).&#xa;3. Class Nilai Mata Kuliah memiliki method inputNilai(nilai: int) (menyimpan nilai dengan status BELUM_TERPUBLIKASI) dan publikasikan() (mengubah status menjadi TERPUBLIKASI).&#xa;4. KHS tidak dimodelkan sebagai class domain karena merupakan dokumen keluaran hasil baca dari data Mahasiswa dan Nilai Mata Kuliah.&#xa;5. Kalender Akademik (SIA-UC07) tetap merupakan keputusan terbuka sehingga tidak dimodelkan sebagai class pada diagram ini." vertex="1">
+                    <mxGeometry height="115" width="970" x="220" y="495" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
